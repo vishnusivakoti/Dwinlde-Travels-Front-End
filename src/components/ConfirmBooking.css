@@ -1,0 +1,345 @@
+.confirm-booking-root {
+    position: relative;
+    min-height: 100vh;
+    width: 100vw;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  
+  /* Same background as other pages */
+  .bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1080&q=80') no-repeat center center;
+    background-size: cover;
+    filter: blur(3px) brightness(0.7);
+    z-index: 0;
+  }
+  
+  /* Header styling */
+  .main-header {
+    width: 100%;
+    padding: 2rem 2rem 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .logo {
+    font-size: 2.3em;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 1px;
+  }
+  
+  .back-btn {
+    padding: 0.7em 2em;
+    background: #3874ff;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.18em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .back-btn:hover {
+    background: #2456b1;
+  }
+  
+  /* Container that uses full laptop screen */
+  .booking-container {
+    position: relative;
+    z-index: 1;
+    padding: 1rem 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: calc(100vh - 120px);
+  }
+  
+  /* Large card that uses most of the screen */
+  .booking-card {
+    background: rgba(255,255,255,0.95);
+    padding: 2em 2.5em;
+    border-radius: 24px;
+    box-shadow: 0 18px 54px #0003;
+    backdrop-filter: blur(14px);
+    width: 95%;
+    max-width: 1200px;
+    height: fit-content;
+    min-height: calc(100vh - 200px);
+  }
+  
+  .booking-card h2 {
+    text-align: center;
+    color: #1746a2;
+    margin-bottom: 1.5em;
+    font-size: 2.2em;
+    font-weight: 700;
+  }
+  
+  .card-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 1.5em;
+  }
+  
+  /* Journey Summary - Horizontal layout */
+  .journey-summary {
+    background: #f8faff;
+    padding: 1.5em;
+    border-radius: 16px;
+    border: 1px solid #e0e6ff;
+  }
+  
+  .journey-summary h3 {
+    color: #3874ff !important;
+    margin-bottom: 1em;
+    font-size: 1.3em;
+    font-weight: 600;
+  }
+  
+  .journey-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+    align-items: center;
+  }
+  
+  .route-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+  }
+  
+  .route {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #000000 !important;
+  }
+  
+  .date {
+    color: #000000 !important;
+    font-weight: 600;
+    font-size: 1.1em;
+  }
+  
+  .time-section {
+    display: flex;
+    gap: 2em;
+    justify-content: flex-end;
+  }
+  
+  .time-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3em;
+  }
+  
+  .time-label {
+    font-size: 0.9em;
+    color: #666666 !important;
+    font-weight: 500;
+  }
+  
+  .time-value {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #000000 !important;
+  }
+  
+  /* Form and Summary - Side by side layout */
+  .form-and-summary {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2em;
+    flex: 1;
+  }
+  
+  /* Passenger Details */
+  .passenger-details {
+    background: #f8faff;
+    padding: 1.5em;
+    border-radius: 16px;
+    border: 1px solid #e0e6ff;
+    height: fit-content;
+  }
+  
+  .passenger-details h3 {
+    color: #3874ff !important;
+    margin-bottom: 1em;
+    font-size: 1.3em;
+    font-weight: 600;
+  }
+  
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+    color: #000000 !important;
+    font-size: 0.95em;
+  }
+  
+  .form-group input,
+  .form-group select {
+    padding: 0.8em 1em;
+    border: 1.5px solid #b9d1ff;
+    border-radius: 8px;
+    background: #fff !important;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.2s;
+    color: #000000 !important;
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: #3874ff;
+    background: #eef6ff;
+    color: #000000 !important;
+  }
+  
+  .form-group input::placeholder {
+    color: #666666 !important;
+  }
+  
+  /* Price Summary */
+  .price-summary {
+    background: #f8faff;
+    padding: 1.5em;
+    border-radius: 16px;
+    border: 1px solid #e0e6ff;
+    height: fit-content;
+    color: #000000 !important;
+  }
+  
+  .price-summary h3 {
+    color: #3874ff !important;
+    margin-bottom: 1em;
+    font-size: 1.3em;
+    font-weight: 600;
+  }
+  
+  .price-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    color: #000000 !important;
+  }
+  
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em 0;
+    font-size: 1em;
+    color: #000000 !important;
+  }
+  
+  .price-row span {
+    color: #000000 !important;
+  }
+  
+  .price-row.total {
+    border-top: 2px solid #3874ff;
+    padding-top: 1em;
+    margin-top: 0.5em;
+    font-weight: 700;
+    font-size: 1.3em;
+    color: #000000 !important;
+  }
+  
+  /* Book Now Button */
+  .book-now-btn {
+    width: 100%;
+    padding: 1.2em 2em;
+    background: #3874ff;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 16px #3874ff55;
+    margin-top: 1em;
+  }
+  
+  .book-now-btn:hover:not(:disabled) {
+    background: #2456b1;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px #3874ff77;
+    color: #ffffff !important;
+  }
+  
+  .book-now-btn:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    color: #ffffff !important;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .form-and-summary {
+      grid-template-columns: 1fr;
+      gap: 1.5em;
+    }
+    
+    .journey-info {
+      grid-template-columns: 1fr;
+      gap: 1em;
+    }
+    
+    .time-section {
+      justify-content: center;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .booking-card {
+      width: 95vw;
+      padding: 1.5em;
+      min-height: auto;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+    
+    .journey-info {
+      text-align: center;
+    }
+    
+    .time-section {
+      flex-direction: column;
+      gap: 1em;
+    }
+  }
+  

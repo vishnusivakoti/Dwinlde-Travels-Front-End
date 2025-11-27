@@ -1,0 +1,188 @@
+.pnr-status-root {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e6ff 0%, #f8fafc 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.pnr-status-header {
+  width: 100vw;
+  background: #3874ff;
+  padding: 2rem 0 1rem 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.back-btn {
+  background: #fff;
+  color: #3874ff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-left: 2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(59,130,246,0.08);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.back-btn:hover {
+  background: #e0e6ff;
+  color: #1746a2;
+  transform: scale(1.05);
+}
+
+.pnr-status-container {
+  width: 100vw;
+  max-width: 900px;
+  margin: 2rem auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pnr-success-card, .pnr-error-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(59,130,246,0.12);
+  padding: 2.5rem 2.5rem;
+  margin-top: 0;
+  width: 100%;
+  max-width: 700px;
+  animation-duration: 0.7s;
+  animation-fill-mode: both;
+  border-left: 10px solid #f59e42;
+  transition: border-color 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.pnr-success-card {
+  border-left: 10px solid #22c55e;
+}
+
+.pnr-success-card.animate-success {
+  animation-name: cardInSuccess;
+}
+
+.pnr-success-card.animate-fail {
+  border-left: 10px solid #ef4444;
+  animation-name: cardInFail;
+}
+
+.pnr-error-card {
+  border-left: 10px solid #ef4444;
+  animation-name: cardInFail;
+}
+
+.success-icon, .error-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.success-icon {
+  color: #22c55e;
+  animation: bounceIn 0.7s;
+}
+
+.error-icon {
+  color: #ef4444;
+  animation: shakeIn 0.7s;
+}
+
+.pnr-success-card h2, .pnr-error-card h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+  color: #1746a2;
+}
+
+.pnr-success-card p, .pnr-error-card p {
+  font-size: 1.15rem;
+  color: #222;
+  margin-bottom: 0.7rem;
+  font-weight: 500;
+}
+
+.pnr-success-card span, .pnr-error-card span {
+  font-weight: bold;
+}
+
+@keyframes cardInSuccess {
+  from { opacity: 0; transform: translateY(40px) scale(0.95);}
+  to { opacity: 1; transform: translateY(0) scale(1);}
+}
+
+@keyframes cardInFail {
+  from { opacity: 0; transform: translateY(-40px) scale(0.95);}
+  to { opacity: 1; transform: translateY(0) scale(1);}
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.7);}
+  60% { transform: scale(1.2);}
+  100% { transform: scale(1);}
+}
+
+@keyframes shakeIn {
+  0% { transform: translateX(-10px);}
+  60% { transform: translateX(10px);}
+  100% { transform: translateX(0);}
+}
+
+.pnr-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.loader-animation {
+  width: 48px;
+  height: 48px;
+  border: 6px solid #3874ff;
+  border-top: 6px solid #e0e6ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 900px) {
+  .pnr-status-container {
+    max-width: 98vw;
+    padding: 0 1vw;
+  }
+  .pnr-success-card, .pnr-error-card {
+    max-width: 98vw;
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .pnr-status-header {
+    padding: 1rem 0 0.5rem 0;
+  }
+  .back-btn {
+    margin-left: 1rem;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+  }
+  .pnr-success-card, .pnr-error-card {
+    padding: 1.2rem 0.5rem;
+    font-size: 1em;
+  }
+  .pnr-success-card h2, .pnr-error-card h2 {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,45 @@
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(0,0,0,0.3); z-index: 1000;
+    animation: fadeIn 0.4s;
+  }
+  
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1;} }
+  
+  .modal-box {
+    background: #fff; border-radius: 16px; padding: 2em 2em 1em 2em; min-width: 300px; min-height: 280px;
+    box-shadow: 0 6px 24px #0004; position: relative;
+    transition: transform 0.45s cubic-bezier(.68,-.55,.27,1.55);
+  }
+  
+  .slide-register {
+    transform: translateX(60px);
+  }
+  
+  .tab-switch { display: flex; gap: 1em; margin-bottom: 1.1em; }
+  .tab-switch button { background: #eee; border: none; padding: 0.5em 2em; font-weight: 500; font-size: 1em; border-radius: 7px 7px 0 0; cursor: pointer; }
+  .tab-switch button.active { 
+    background: linear-gradient(90deg,#ea4c89 20%,#ff52a2 80%); color: #fff; box-shadow: 0 2px 8px #ea4c88a5; }
+  
+  .login-form, .register-form {
+    display: flex; flex-direction: column; gap: 1em;
+  }
+  
+  .login-form input, .register-form input {
+    padding: 0.7em; border-radius: 6px; border: 1px solid #d8d8d8; background: #fafaff; font-size: 1em;
+  }
+  
+  .login-btn, .register-btn {
+    background: linear-gradient(90deg,#ea4c89 20%,#ff52a2 80%);
+    color: #fff; font-weight: 600; padding: 0.7em 1.4em; border-radius: 8px; border: none; cursor: pointer;
+    margin-top: 0.7em;
+    box-shadow: 0 4px 18px #ea4c8855;
+  }
+  
+  .close-modal {
+    position: absolute; top: 1em; right: 1.1em; background: none; color: #ea4c89; font-size: 2em; border: none; cursor: pointer;
+  }
+  
+  .forgot-link { color: #ea4c89; font-size: 0.93em; text-align: right; text-decoration: underline; margin: 0.2em 0; }
+  

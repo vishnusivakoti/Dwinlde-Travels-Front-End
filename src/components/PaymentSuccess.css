@@ -1,0 +1,323 @@
+.success-root {
+    position: relative;
+    min-height: 100vh;
+    width: 100vw;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  
+  /* Same background as other pages */
+  .bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1080&q=80') no-repeat center center;
+    background-size: cover;
+    filter: blur(3px) brightness(0.7);
+    z-index: 0;
+  }
+  
+  /* Header styling */
+  .main-header {
+    width: 100%;
+    padding: 2rem 2rem 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .logo {
+    font-size: 2.3em;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 1px;
+  }
+  
+  .home-btn-header {
+    padding: 0.7em 2em;
+    background: #3874ff;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.18em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .home-btn-header:hover {
+    background: #2456b1;
+  }
+  
+  /* Main container */
+  .success-container {
+    position: relative;
+    z-index: 1;
+    padding: 1rem 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: calc(100vh - 120px);
+  }
+  
+  /* Success card */
+  .success-card {
+    background: rgba(255,255,255,0.95);
+    padding: 3em 3em;
+    border-radius: 24px;
+    box-shadow: 0 18px 54px #0003;
+    backdrop-filter: blur(14px);
+    width: 95%;
+    max-width: 1000px;
+    text-align: left;
+  }
+  
+  /* Success header */
+  .success-header {
+    text-align: center;
+    margin-bottom: 3em;
+  }
+  
+  .success-icon {
+    margin-bottom: 1em;
+  }
+  
+  .success-header h1 {
+    color: #28a745;
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+  }
+  
+  .success-header p {
+    color: #666;
+    font-size: 1.2em;
+    margin: 0;
+  }
+  
+  /* Booking details */
+  .booking-details h2 {
+    color: #1746a2;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 1.5em;
+    text-align: center;
+  }
+  
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2em;
+    margin-bottom: 2em;
+  }
+  
+  .detail-section {
+    background: #f8faff;
+    padding: 1.5em;
+    border-radius: 12px;
+    border: 1px solid #e0e6ff;
+  }
+  
+  .detail-section h3 {
+    color: #3874ff;
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 1em;
+    border-bottom: 2px solid #3874ff;
+    padding-bottom: 0.5em;
+  }
+  
+  .detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7em 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .detail-row:last-child {
+    border-bottom: none;
+  }
+  
+  .detail-label {
+    color: #000000;
+    font-weight: 500;
+    font-size: 1em;
+  }
+  
+  .detail-value {
+    color: #000000;
+    font-weight: 600;
+    font-size: 1em;
+    text-align: right;
+  }
+  
+  .booking-ref {
+    background: #3874ff;
+    color: white !important;
+    padding: 0.3em 0.8em;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 1.1em;
+  }
+  
+  .status-success {
+    color: #28a745 !important;
+    font-weight: 700;
+  }
+  
+  .route-info {
+    color: #1746a2 !important;
+    font-weight: 700;
+  }
+  
+  .total-amount {
+    color: #1746a2 !important;
+    font-size: 1.2em;
+    font-weight: 700;
+  }
+  
+  /* Action buttons */
+  .action-buttons {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    margin: 2em 0;
+  }
+  
+  .print-btn,
+  .home-btn {
+    padding: 1em 2em;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+  }
+  
+  .print-btn {
+    background: #6c757d;
+    color: white;
+  }
+  
+  .print-btn:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+  }
+  
+  .home-btn {
+    background: #3874ff;
+    color: white;
+  }
+  
+  .home-btn:hover {
+    background: #2456b1;
+    transform: translateY(-2px);
+  }
+  
+  /* Notice section */
+  .notice-section {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 1.5em;
+    margin-top: 2em;
+  }
+  
+  .notice-section h4 {
+    color: #856404;
+    margin-bottom: 1em;
+    font-size: 1.2em;
+  }
+  
+  .notice-section ul {
+    color: #856404;
+    margin: 0;
+    padding-left: 1.2em;
+  }
+  
+  .notice-section li {
+    margin-bottom: 0.5em;
+    line-height: 1.4;
+  }
+  
+  /* Loading and error states */
+  .loading-container,
+  .error-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+  }
+  
+  .loading-container h2,
+  .error-container h2 {
+    font-size: 2em;
+    margin-bottom: 1em;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .success-card {
+      padding: 2em 1.5em;
+      width: 95vw;
+    }
+    
+    .details-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5em;
+    }
+    
+    .action-buttons {
+      flex-direction: column;
+    }
+    
+    .print-btn,
+    .home-btn {
+      width: 100%;
+      justify-content: center;
+    }
+    
+    .detail-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5em;
+    }
+    
+    .detail-value {
+      text-align: left;
+    }
+  }
+  
+  /* Print styles */
+  @media print {
+    .bg-image,
+    .main-header,
+    .action-buttons {
+      display: none !important;
+    }
+    
+    .success-card {
+      box-shadow: none;
+      background: white;
+      padding: 1em;
+    }
+    
+    .success-header {
+      color: #000 !important;
+    }
+  }
+  
